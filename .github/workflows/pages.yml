@@ -28,6 +28,8 @@ jobs:
           curl --fail --location --output dist/index.html https://raw.githubusercontent.com/shreyas551-rash/Portfolio-/main/index.html
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
